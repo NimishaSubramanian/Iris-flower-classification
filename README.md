@@ -1,32 +1,53 @@
-# Iris-flower-classification
+# 🌸 Iris Flower Classification using Machine Learning
 
 ## Project Overview
-This machine learning project predicts the species of Iris flowers based on sepal and petal measurements.
+This project focuses on classifying Iris flowers into three species using Machine Learning classification techniques.
 
 ## Objective
-To develop a classification model that identifies Iris flower species using machine learning techniques.
+To build a classification model that predicts the species of an Iris flower based on its sepal and petal measurements.
 
-## Technologies Used
+## Dataset
+The Iris dataset contains 150 flower samples with four numerical features:
+
+- Sepal Length
+- Sepal Width
+- Petal Length
+- Petal Width
+
+**Target Classes:**
+- Iris-setosa
+- Iris-versicolor
+- Iris-virginica
+
+## Tools & Technologies
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Random Forest Classifier
+- Jupyter Notebook
 
 ## Project Workflow
-1. Data collection and loading
-2. Data preprocessing
-3. Exploratory Data Analysis (EDA)
-4. Data visualization
-5. Model training using Random Forest
-6. Model evaluation using accuracy score and confusion matrix
+1. Data Loading
+2. Exploratory Data Analysis (EDA)
+3. Data Visualization
+4. Data Preprocessing
+5. Model Training
+6. Model Evaluation
+7. Flower Species Prediction
 
-## Iris Species
-- Iris Setosa
-- Iris Versicolor
-- Iris Virginica
+## Machine Learning Algorithm
+Random Forest Classifier
+
+## Model Evaluation
+The model is evaluated using:
+- Accuracy Score
+- Confusion Matrix
+- Classification Report
 
 ## Conclusion
-The project demonstrates the application of machine learning classification techniques to predict Iris flower species based on flower measurements.
+This project demonstrates the application of supervised machine learning for multi-class classification using the Iris dataset.
+
+## Author
+**Nimisha S**
