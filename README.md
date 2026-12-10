@@ -49,5 +49,9 @@ The model is evaluated using:
 ## Conclusion
 This project demonstrates the application of supervised machine learning for multi-class classification using the Iris dataset.
 
-## Author
-**Nimisha S**
+## 👩‍💻 Author
+
+**Nimisha S**  
+Aspiring Data Analyst
+
+[GitHub](https://github.com/NimishaSubramanian)
